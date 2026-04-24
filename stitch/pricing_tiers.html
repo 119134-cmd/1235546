@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>套餐方案 - 陽光森活餐廳</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@400;500;700&amp;family=Noto+Sans+TC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#28d411",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#122210",
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Newsreader', 'Noto Sans TC', sans-serif;
+            background-color: #f6f8f6;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased text-background-dark min-h-screen flex flex-col">
+<!-- Shared Component: BottomNavBar & Header Container -->
+<div class="relative flex h-auto w-full flex-col bg-white group/design-root overflow-x-hidden" style='font-family: Newsreader, "Noto Sans", sans-serif;'>
+<div class="flex gap-2 border-t border-[#f1f4f0] bg-white px-4 pb-3 pt-2">
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#668961]" href="index.html">
+<div class="text-[#668961] flex h-8 items-center justify-center" data-icon="House" data-size="24px" data-weight="regular">
+<svg fill="currentColor" height="24px" viewbox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M218.83,103.77l-80-75.48a1.14,1.14,0,0,1-.11-.11,16,16,0,0,0-21.53,0l-.11.11L37.17,103.77A16,16,0,0,0,32,115.55V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V160h32v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V115.55A16,16,0,0,0,218.83,103.77ZM208,208H160V160a16,16,0,0,0-16-16H112a16,16,0,0,0-16,16v48H48V115.55l.11-.1L128,40l79.9,75.43.11.1Z"></path>
+</svg>
+</div>
+<p class="text-[#668961] text-xs font-medium leading-normal tracking-[0.015em]">首頁</p>
+</a>
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-[#121811]" href="updated_with_food_2.html">
+<div class="text-[#121811] flex h-8 items-center justify-center" data-icon="ForkKnife" data-size="24px" data-weight="fill">
+<svg fill="currentColor" height="24px" viewbox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M216,40V224a8,8,0,0,1-16,0V176H152a8,8,0,0,1-8-8,268.75,268.75,0,0,1,7.22-56.88c9.78-40.49,28.32-67.63,53.63-78.47A8,8,0,0,1,216,40Zm-96.11-1.31a8,8,0,1,0-15.78,2.63L111.89,88H88V40a8,8,0,0,0-16,0V88H48.11l7.78-46.68a8,8,0,1,0-15.78-2.63l-8,48A8.17,8.17,0,0,0,32,88a48.07,48.07,0,0,0,40,47.32V224a8,8,0,0,0,16,0V135.32A48.07,48.07,0,0,0,128,88a8.17,8.17,0,0,0-.11-1.31Z"></path>
+</svg>
+</div>
+<p class="text-[#121811] text-xs font-medium leading-normal tracking-[0.015em]">菜單</p>
+</a>
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#668961]" href="pricing_tiers.html">
+<div class="text-[#668961] flex h-8 items-center justify-center" data-icon="CalendarBlank" data-size="24px" data-weight="regular">
+<svg fill="currentColor" height="24px" viewbox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Z"></path>
+</svg>
+</div>
+<p class="text-[#668961] text-xs font-medium leading-normal tracking-[0.015em]">訂位</p>
+</a>
+</div>
+<div class="flex items-center bg-white p-4 pb-2 justify-between">
+<h2 class="text-[#121811] text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pl-12 pr-12">陽光森活餐廳</h2>
+</div>
+<h2 class="text-[#121811] text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">套餐方案</h2>
+<div class="h-5 bg-white"></div>
+</div>
+<!-- Main Content: Pricing Cards -->
+<main class="flex-1 bg-background-light px-4 pb-16 pt-2 flex flex-col gap-6">
+<!-- Tier 1: Morning Light Single Meal -->
+<article class="bg-white rounded-xl p-6 shadow-sm border border-transparent hover:border-primary focus-within:border-primary transition-all duration-300 cursor-pointer group">
+<h3 class="text-xl font-bold text-background-dark font-display">晨光單人餐</h3>
+<div class="text-3xl font-bold text-background-dark mt-2 mb-6">NT$ 380</div>
+<ul class="space-y-3">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-background-dark/80 text-sm mt-0.5">田園翠綠沙拉佐特調油醋</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-background-dark/80 text-sm mt-0.5">每日主廚精選暖胃濃湯</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-background-dark/80 text-sm mt-0.5">義式香料烤雞腿排 或 鮮蔬野菇燉飯</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-background-dark/80 text-sm mt-0.5">任選 120 元內飲品乙杯</span>
+</li>
+</ul>
+</article>
+<!-- Tier 2: Forest Life Double Meal (Highlighted) -->
+<article class="bg-primary text-white rounded-xl p-6 shadow-lg border-2 border-primary transform scale-[1.02] relative z-10 transition-all duration-300 cursor-pointer">
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-white text-primary text-xs font-bold px-4 py-1.5 rounded-full shadow-md whitespace-nowrap">
+                店長推薦
+            </div>
+<h3 class="text-xl font-bold font-display text-white mt-2">森活雙人餐</h3>
+<div class="text-3xl font-bold mt-2 mb-6 text-white">NT$ 880</div>
+<ul class="space-y-3">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-white text-xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-white/90 text-sm mt-0.5">豪華雙人份陽光生菜沙拉盤</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-white text-xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-white/90 text-sm mt-0.5">經典開胃小點雙拼 (松露薯條/酥炸洋蔥圈)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-white text-xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-white/90 text-sm mt-0.5">任選兩道 380 元內主餐 (含義大利麵/燉飯)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-white text-xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-white/90 text-sm mt-0.5">任選兩杯飲品及兩份手作甜點</span>
+</li>
+</ul>
+</article>
+<!-- Tier 3: Sunshine Family Feast -->
+<article class="bg-white rounded-xl p-6 shadow-sm border border-transparent hover:border-primary focus-within:border-primary transition-all duration-300 cursor-pointer group">
+<h3 class="text-xl font-bold text-background-dark font-display">陽光家庭宴</h3>
+<div class="text-3xl font-bold text-background-dark mt-2 mb-6">NT$ 1,680</div>
+<ul class="space-y-3">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-background-dark/80 text-sm mt-0.5">特大份量全家福海陸沙拉</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-background-dark/80 text-sm mt-0.5">歡聚炸物大拼盤 (薯條/雞塊/起司條)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-background-dark/80 text-sm mt-0.5">任選四道主餐 (升級一份頂級肋眼牛排)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-background-dark/80 text-sm mt-0.5">四杯飲品與主廚特製家庭號分享蛋糕</span>
+</li>
+</ul>
+</article>
+</main>
+</body></html>

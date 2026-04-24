@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&amp;family=Newsreader:opsz,wght@6..72,400;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#f2fde9",
+                    "on-primary-fixed": "#012200",
+                    "on-primary-container": "#065500",
+                    "on-primary": "#ffffff",
+                    "on-surface-variant": "#3d4b37",
+                    "surface-bright": "#f2fde9",
+                    "primary": "#0a6e00",
+                    "secondary-fixed-dim": "#83db6c",
+                    "surface-container-highest": "#dbe6d2",
+                    "surface-container-low": "#ecf7e3",
+                    "on-tertiary-fixed-variant": "#782b49",
+                    "surface": "#f2fde9",
+                    "on-error-container": "#93000a",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#0a6e00",
+                    "on-error": "#ffffff",
+                    "primary-container": "#28d411",
+                    "on-tertiary-container": "#7a2d4b",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#ff99ba",
+                    "error": "#ba1a1a",
+                    "on-surface": "#151e12",
+                    "surface-container": "#e7f1dd",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#065300",
+                    "tertiary": "#964261",
+                    "on-secondary-fixed-variant": "#065300",
+                    "outline-variant": "#bbcbb2",
+                    "primary-fixed-dim": "#3fe428",
+                    "tertiary-fixed-dim": "#ffb1c8",
+                    "inverse-primary": "#3fe428",
+                    "primary-fixed": "#78ff5d",
+                    "inverse-surface": "#2a3326",
+                    "secondary-container": "#9bf583",
+                    "outline": "#6d7b65",
+                    "surface-dim": "#d3ddca",
+                    "tertiary-fixed": "#ffd9e2",
+                    "on-secondary-container": "#1a720d",
+                    "surface-variant": "#dbe6d2",
+                    "secondary-fixed": "#9ef885",
+                    "secondary": "#146e07",
+                    "surface-container-high": "#e1ecd8",
+                    "on-background": "#151e12",
+                    "inverse-on-surface": "#eaf4e0",
+                    "on-secondary-fixed": "#012200",
+                    "on-tertiary-fixed": "#3e001d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-pt": "1.5rem",
+                    "card-padding": "1.25rem",
+                    "inline-gap": "1.25rem",
+                    "stack-gap": "1.5rem",
+                    "container-px": "1.5rem"
+            },
+            "fontFamily": {
+                    "nav-label": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "price-display": ["Plus Jakarta Sans"],
+                    "h3": ["Newsreader"],
+                    "h1": ["Newsreader"]
+            },
+            "fontSize": {
+                    "nav-label": ["10px", {"lineHeight": "1rem", "fontWeight": "700"}],
+                    "body-md": ["0.875rem", {"lineHeight": "1.25rem", "fontWeight": "400"}],
+                    "price-display": ["1.25rem", {"lineHeight": "1.75rem", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h3": ["1.125rem", {"lineHeight": "1.75rem", "fontWeight": "700"}],
+                    "h1": ["1.5rem", {"lineHeight": "2rem", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-white/90 backdrop-blur-md border-b border-stone-100 shadow-sm fixed top-0 z-50 w-full">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="text-green-700 hover:bg-stone-50 active:scale-95 transition-all p-2 rounded-full">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-newsreader text-2xl font-black text-orange-600">陽光森活餐廳</h1>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-orange-600 font-bold font-newsreader text-lg" href="index.html">首頁</a>
+<a class="text-stone-600 hover:text-green-600 transition-colors font-newsreader text-lg" href="updated_with_food_2.html">菜單</a>
+<a class="text-stone-600 hover:text-green-600 transition-colors font-newsreader text-lg" href="pricing_tiers.html">預約</a>
+<a class="text-stone-600 hover:text-green-600 transition-colors font-newsreader text-lg" href="reviews_location.html">關於我們</a>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary/20 hover:border-primary transition-colors cursor-pointer active:scale-95">
+<img alt="User profile avatar" data-alt="close-up portrait of a smiling middle-aged man with short hair in a bright clean studio setting with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5_4j-tpyUX5IiKY9kjEQyDRqyTPoxdZZ-g3KKChHg9Osl0_rVANPJpeP3IBScgRM5YxckRlr9XxQdsLN9yLVupbp_Fady1QtFgyTLPsaFBzEiMANF7boq98e_l2dDALkGKTF_S2L6GNavlZEZzVIv3AK7kacAOQnyie_6pKfd1jCE_pSj3rSVxqPVPHtJlNCKeHq9vNX-dEMYDVd4uShGnVN1MtVJjrJ-1Dpn_7s-DBobKG_6LvzEbf3RHLodIADO1REdQkMk2IOu"/>
+</div>
+</div>
+</header>
+<main class="pt-20 pb-24">
+<!-- Hero Section -->
+<section class="relative bg-[#fff9eb] overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 py-12 md:py-24 flex flex-col md:flex-row items-center gap-12">
+<div class="flex-1 space-y-8 z-10">
+<div class="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-full font-bold text-sm">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">eco</span>
+                        自然原味，純淨森活
+                    </div>
+<h2 class="font-h1 text-4xl md:text-6xl text-on-background leading-tight">
+                        讓味蕾在大自然中<br/>
+<span class="text-secondary">深呼吸</span>
+</h2>
+<p class="text-on-surface-variant text-lg max-w-lg font-body-md">
+                        我們嚴選在地小農當季食材，結合星級主廚的創意工法，為您呈現每一道充滿活力與生命力的美味佳餚。
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-bold text-lg hover:shadow-lg active:scale-95 transition-all flex items-center gap-2">
+                            立即訂位
+                            <span class="material-symbols-outlined">calendar_today</span>
+</button>
+<button class="border-2 border-primary text-primary px-8 py-4 rounded-full font-bold text-lg hover:bg-primary/5 active:scale-95 transition-all">
+                            探索菜單
+                        </button>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="absolute -top-12 -right-12 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-12 -left-12 w-64 h-64 bg-orange-200/20 rounded-full blur-3xl"></div>
+<div class="relative rounded-[2rem] overflow-hidden shadow-2xl border-8 border-white">
+<img alt="Signature dish" class="w-full h-[500px] object-cover" data-alt="professional food photography of a vibrant grain bowl with roasted salmon, avocado slices, quinoa, and fresh microgreens on a ceramic plate, bright natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnSmI95gEfPLHMxdTJltd6wj4zpLlbLFygnQdTQGRgHcyoUYCoJqvjcNDp18ZMY0FXZpsB_NhsHZK9wsMlspBBltDkyOeKSUPk34tBurXu8iVnZo3c4QXDggARw9ohSzJvwIYnHUJb2kkMbqEKGtmdsqaGCAg9ybokn6W389vP5vF-sGB8-y9cvUBpJxZnYqjDmnHF-04adtFfDCqL5kheN6IBxfNCLDRCSpt49W7ju8aUkf8huV2WQr9Ihk3ODFJSkEEOB4WouDvE"/>
+</div>
+</div>
+</div>
+<!-- Decorative wave -->
+<div class="absolute bottom-0 left-0 w-full leading-[0]">
+<svg class="text-background fill-current" fill="none" viewbox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 120V46.035C169.5 97.476 352.5 125.753 540 125.753C727.5 125.753 910.5 97.476 1080 46.035C1252.5 -6.223 1440 46.035 1440 46.035V120H0Z"></path>
+</svg>
+</div>
+</section>
+<!-- Features Bento Grid -->
+<section class="max-w-7xl mx-auto px-6 py-16">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Feature 1: Fresh Ingredients -->
+<div class="group bg-white rounded-3xl p-8 border border-stone-100 shadow-sm hover:shadow-md transition-all flex flex-col gap-6">
+<div class="w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">potted_plant</span>
+</div>
+<div>
+<h3 class="font-h3 text-2xl text-on-surface mb-2">新鮮食材</h3>
+<p class="text-on-surface-variant">每日從在地特約農場直送，確保每一片葉子都帶著清晨的露水與土壤的芬芳。</p>
+</div>
+<div class="mt-auto overflow-hidden rounded-xl">
+<img alt="Fresh vegetables" class="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" data-alt="close-up of colorful variety of organic market vegetables including tomatoes, peppers, and leafy greens in wooden crates with soft outdoor light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3TAXsfxAVdGuLTOmyo_ZIHWd7tyKnIM3gvxmHtqZVHVxO9FDepiWoioGU21tlVpBaGzVLQoJxGaY4PKsYt-JwKyCu-rfW3bNlm60FeaixFQuqZAeoNVNwXXmbKZDuCgm9ybEZFi9TO3jOqHCYKTT4c8-Pwts0AH1pWjUmYkNRjiTfDCAM_ax89VWrYqUkyU7klm8wHNQE10xvPDTF4hJMkvri5iIvVD3wR9UuSXmak9uXwZmvAruL_LgAuv7XXhz_MP1Q1DG39lF4"/>
+</div>
+</div>
+<!-- Feature 2: Star Chef -->
+<div class="group bg-white rounded-3xl p-8 border border-stone-100 shadow-sm hover:shadow-md transition-all flex flex-col gap-6">
+<div class="w-16 h-16 bg-orange-50 rounded-2xl flex items-center justify-center text-orange-600 group-hover:bg-orange-600 group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+<div>
+<h3 class="font-h3 text-2xl text-on-surface mb-2">星級主廚</h3>
+<p class="text-on-surface-variant">由曾任職於米其林餐廳的主廚團隊領軍，將法式精緻美學融入大自然的原始風味。</p>
+</div>
+<div class="mt-auto overflow-hidden rounded-xl">
+<img alt="Star chef at work" class="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" data-alt="focused professional chef plating a gourmet dish in a modern high-end kitchen with warm dramatic spot lighting and stainless steel surfaces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgbPYaZiTQdzOHzGxsgkGnXBS2_-SOXhUBeK7Fd_RMqMr7lbKI4E0LZjEV_4huxSHst-BPYvLZsH-YYI0jruM22iLE_jzS_0NRTKLAvoSKirbcMNiVtgBg3vsFRqFMJy8LgBVF_eFvBAl8tRusqgcb4OiCWaDt2OAOBTOrXLTf-Bz3yCjaJTNE3IdWbR79dKImIgzMidzPB02kWRlASvDs_2NNBPbxz27EhOibVAU2Mu1v_cPkdipwBMGE7kyPCE2_L5lX6JE5O0g1"/>
+</div>
+</div>
+<!-- Feature 3: Green Environment -->
+<div class="group bg-white rounded-3xl p-8 border border-stone-100 shadow-sm hover:shadow-md transition-all flex flex-col gap-6">
+<div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">forest</span>
+</div>
+<div>
+<h3 class="font-h3 text-2xl text-on-surface mb-2">永續環境</h3>
+<p class="text-on-surface-variant">全店採用環保建材與節能設計，在充滿綠意的用餐空間中，實踐友善地球的承諾。</p>
+</div>
+<div class="mt-auto overflow-hidden rounded-xl">
+<img alt="Restaurant interior" class="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" data-alt="modern restaurant interior with high ceilings, large windows, hanging plants, and sustainable wooden furniture in soft warm daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9Z20HX-zUe02Pw8gzHGSMZovB312lfBh2z-PLl3LAnISsL2Wc45miQrR8YpwlTnNzauxchmp-KI4E0JMTo5rC03vtBVMslW2TPWhiPbZY2ei0obmj1dy_J4415OuAWysRz7PuzhJjDBiyclU51-ty8nKQrNuOb_TKyC3iH0eRew_OtBocOxbmnjEMj06ELzgEZetQZEZ1ydDIAZcHqrb1JQsdVbyBueh7KVrvBtR-DVaeLlBToAfDE3V92ifwJVp2ItyG10ngS79D"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Horizontal Menu Sneak Peek -->
+<section class="py-12">
+<div class="max-w-7xl mx-auto px-6 mb-8 flex justify-between items-end">
+<div>
+<h2 class="font-h1 text-3xl text-on-background">本日推薦</h2>
+<p class="text-on-surface-variant mt-2 font-body-md">主廚根據今晨鮮採食材量身打造的限定美味</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-1 hover:gap-2 transition-all">
+                    查看全部 <span class="material-symbols-outlined text-base">arrow_forward</span>
+</button>
+</div>
+<div class="flex overflow-x-auto gap-5 px-6 pb-8 hide-scrollbar snap-x snap-mandatory">
+<!-- Menu Card 1 -->
+<div class="min-w-[280px] w-[280px] bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-sm snap-start group">
+<div class="relative h-[320px]">
+<span class="absolute top-4 left-4 bg-primary text-white text-[10px] font-bold px-3 py-1 rounded-full z-10">熱銷</span>
+<img alt="Super Salad" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="top-down view of a lush mediterranean salad with feta, olives, chickpeas, and fresh herbs in a ceramic bowl on a light stone background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4sSQnKL1t5SRhGeNlGGdGOyKC2N426Tgy72StSKO_Yj2EZfSP9J2VjPymjIibfWcKlgUjlIhyGTuaylcQv8LjF1sxO_80xpPIoaqBfQ_ugWwoRiGvlyb2wvoPfPyXfao_LLCgEP3FNQcYX1vcYE4N0QxY3zVyyuUYT0K0259GRv4YmoI96bsZB4iZv8ywIeUQDi2CT--x45P7Oppfr-YR30F2pHVC6fi0HCQrsaj1LV_-hOO3sWA21YpLH8NYSYY9jrtDSgpYAnUB"/>
+<div class="absolute bottom-4 right-4">
+<button class="w-10 h-10 bg-white/90 backdrop-blur rounded-full flex items-center justify-center text-primary shadow-lg hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<div class="p-5">
+<h4 class="font-h3 text-xl mb-1">地中海陽光沙拉</h4>
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-4">嚴選初榨橄欖油、鮮甜彩椒與希臘費塔起司的完美邂逅。</p>
+<div class="flex justify-between items-center">
+<span class="font-price-display text-primary">$320</span>
+<div class="flex items-center gap-1 text-orange-400">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-on-surface">4.9</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Menu Card 2 -->
+<div class="min-w-[280px] w-[280px] bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-sm snap-start group">
+<div class="relative h-[320px]">
+<img alt="Nourish Bowl" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="vibrant healthy bowl with edamame, shredded carrots, red cabbage, and grilled chicken breast beautifully arranged on a white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCctK6o4Ly5fgBBRK4ZiQWVNnYQYZMX1UhBCMQIJEgTgMjvNhYR62o_05wnEjUiWlyfQ_J9cB2a76WjlnhvT41fsX419c8lb5AmJo7Kxx5eSbUIbFGlU-cLSdxBhhFlVQ7_Vx8nh_oq5GQW5-r77rWiiGDi00hlys4UXJbre2XPh6rwsPuQiHVXcUZUMDWcYEJS3x0qOA0jaS-jDJ-3cvslr11xUjCX_OjlMHb7xwYMKhmaBN35QDXdluO-kPJRPYekvmRPK9jTJe7E"/>
+<div class="absolute bottom-4 right-4">
+<button class="w-10 h-10 bg-white/90 backdrop-blur rounded-full flex items-center justify-center text-primary shadow-lg hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<div class="p-5">
+<h4 class="font-h3 text-xl mb-1">森林活力能量碗</h4>
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-4">高纖紅藜麥搭搭配舒肥嫩雞胸，補足一整天的健康能量。</p>
+<div class="flex justify-between items-center">
+<span class="font-price-display text-primary">$380</span>
+<div class="flex items-center gap-1 text-orange-400">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-on-surface">4.8</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Menu Card 3 -->
+<div class="min-w-[280px] w-[280px] bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-sm snap-start group">
+<div class="relative h-[320px]">
+<span class="absolute top-4 left-4 bg-tertiary text-white text-[10px] font-bold px-3 py-1 rounded-full z-10">新品</span>
+<img alt="Roast Beef" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="succulent slices of medium-rare roast beef served with roasted seasonal root vegetables and a rich dark sauce on a white plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrP0FGaWtwgWikmYhf_3FbsDl0b4ld3cp-C6AqSOkE6ecdaokIs2C08SddINd8AdqWZyoBxtqKeQi8Ra0BHphox5BtC5lqP2SRPaKmkO5YnqdumrkGDOvsgJMjMXsY1ZAJ3FnDqj1ak44SVHjgNtsUBajVYSED92-C8yhTUT3Rhx3uHY1sPRHKf3gaaYa7ZBKaaFC4CTrK5zVr5ltsXUSO674Ub6UZ-xQIrI5AZpHQFIu64cn4Lqb6bwSPQPROJNv4PDgs-P61zp0C"/>
+<div class="absolute bottom-4 right-4">
+<button class="w-10 h-10 bg-white/90 backdrop-blur rounded-full flex items-center justify-center text-primary shadow-lg hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<div class="p-5">
+<h4 class="font-h3 text-xl mb-1">嫩煎香草小農牛</h4>
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-4">慢火煎烤出的誘人焦香，鎖住在地放牧牛的鮮甜肉汁。</p>
+<div class="flex justify-between items-center">
+<span class="font-price-display text-primary">$560</span>
+<div class="flex items-center gap-1 text-orange-400">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-on-surface">5.0</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Menu Card 4 -->
+<div class="min-w-[280px] w-[280px] bg-white rounded-3xl overflow-hidden border border-stone-100 shadow-sm snap-start group">
+<div class="relative h-[320px]">
+<img alt="Fruit Tart" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="exquisite artisan fruit tart with glossy mixed berries and cream filling on a delicate pastry crust, elegant presentation on a marble surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOagwDMOonc1KlzaHEKq2Al1g0qalHbopO2DQDUjWDButGVgUwds7CawpnpmsqpyuXGlZ0g5RutoV0P-y2hRM1mRhZC6ZoArastX8NEgUyFQmgre85_IhP89qkplyi27M4nePaLU1ltL07XOq9h-yn2TkUGrhqgeAMkRcsidZeDcs6ci7l9O_wvLMelRUQEyn5T3pyiz2r0-UdM_liLFVyBOGTE74CyPOSvoAcG7bvE1kB41oI5XlQVtSZNedI8lMI-MwV2i1mgDHS"/>
+<div class="absolute bottom-4 right-4">
+<button class="w-10 h-10 bg-white/90 backdrop-blur rounded-full flex items-center justify-center text-primary shadow-lg hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<div class="p-5">
+<h4 class="font-h3 text-xl mb-1">野莓花園甜點</h4>
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-4">多種當季莓果堆疊而成的視覺饗宴，微酸微甜的幸福滋味。</p>
+<div class="flex justify-between items-center">
+<span class="font-price-display text-primary">$220</span>
+<div class="flex items-center gap-1 text-orange-400">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-on-surface">4.7</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-50 border-t border-stone-200">
+<div class="w-full py-12 px-6 flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-newsreader font-bold text-green-900 text-xl">陽光森活餐廳</span>
+<p class="text-stone-600 text-sm">© 2024 陽光森活餐廳. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-stone-600 hover:text-green-600 transition-opacity font-newsreader text-sm" href="reviews_location.html">關於我們</a>
+<a class="text-stone-600 hover:text-green-600 transition-opacity font-newsreader text-sm" href="reviews_location.html">聯絡資訊</a>
+<a class="text-stone-600 hover:text-green-600 transition-opacity font-newsreader text-sm" href="#">隱私政策</a>
+<a class="text-stone-600 hover:text-green-600 transition-opacity font-newsreader text-sm" href="#">加入我們</a>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-safe h-16 bg-white border-t border-stone-100 shadow-[0_-4px_12px_rgba(0,0,0,0.05)] md:hidden">
+<a class="flex flex-col items-center justify-center text-green-700 bg-green-50 rounded-xl px-3 py-1 active:scale-90 transition-transform duration-150" href="index.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-nav-label text-[10px]">首頁</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 px-3 py-1 hover:text-orange-500 active:scale-90 transition-transform duration-150" href="updated_with_food_2.html">
+<span class="material-symbols-outlined">restaurant_menu</span>
+<span class="font-nav-label text-[10px]">菜單</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 px-3 py-1 hover:text-orange-500 active:scale-90 transition-transform duration-150" href="pricing_tiers.html">
+<span class="material-symbols-outlined">event_available</span>
+<span class="font-nav-label text-[10px]">預約</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 px-3 py-1 hover:text-orange-500 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-nav-label text-[10px]">我的</span>
+</a>
+</nav>
+</body></html>

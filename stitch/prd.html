@@ -1,0 +1,200 @@
+# 陽光森活餐廳網頁
+
+## Product Overview
+
+**The Pitch:** 一個將大自然帶入餐桌的現代化餐廳行動網頁。透過溫暖的陽光色調與森林綠的視覺指引，讓訪客在瀏覽菜單與訂位時，就能感受到生機盎然的用餐氛圍。
+
+**For:** 注重健康飲食、尋求放鬆聚餐空間的都市人，重視餐廳氛圍與食材來源。
+
+**Device:** mobile
+
+**Design Direction:** 溫暖、有機、充滿活力的自然風格。大面積暖黃與淡橘色塊拼接，搭配圓潤的邊角與森林綠點綴，營造無壓力的森活感。
+
+**Inspired by:** Sweetgreen, Oura (earthy tones & organic shapes)
+
+---
+
+## Screens
+
+- **Screen 1: 首頁與特色 (Hero & Features):** 傳遞品牌核心價值，展示三大特色與首要訂位按鈕
+- **Screen 2: 精選菜單 (Menu Gallery):** 視覺化展示招牌菜色圖片與簡介
+- **Screen 3: 套餐方案 (Pricing Tiers):** 三個層級的套餐定價表，引導不同客群選擇
+- **Screen 4: 評價與位置 (Reviews & Location):** 顧客真實回饋、Google地圖嵌入與聯絡資訊頁尾
+
+---
+
+## Key Flows
+
+**立即訂位 (Book a Table):** 訪客受視覺吸引並決定預約
+
+1. User is on 首頁與特色 -> sees 暖黃色背景與森林綠「立即訂位」按鈕
+2. User clicks `立即訂位` -> 頁面平滑滾動至 Screen 4 的聯絡與地圖區塊（或展開訂位 Modal）
+3. User completes form -> 顯示綠色成功提示，完成訂位手續
+
+---
+
+<details>
+<summary>Design System</summary>
+
+## Color Palette
+
+- **Primary:** `#2D5A27` - Buttons, links, CTAs (森林綠)
+- **Background (Hero):** `#FDE68A` - Top section background (暖黃色)
+- **Surface:** `#FFEDD5` - Cards, modals, main content area (淡橘色)
+- **Text:** `#27272A` - Body text, high-contrast readability
+- **Muted:** `#71717A` - Secondary text, borders, subtle icons
+- **Accent:** `#EA580C` - Success, highlights, price tags
+
+## Typography
+
+Choose fonts that are **distinctive and characterful**, not generic defaults.
+
+- **Headings:** `'Shippori Mincho', serif`, 700, 24-36px
+- **Body:** `'Zen Maru Gothic', sans-serif`, 400, 16px
+- **Small text:** `'Zen Maru Gothic', sans-serif`, 400, 14px
+- **Buttons:** `'Zen Maru Gothic', sans-serif`, 500, 16px
+
+**Style notes:** 24px border radius for major containers (cards, images) to mimic organic shapes. No harsh borders; use `0 4px 20px rgba(45, 90, 39, 0.08)` for soft, earthy shadows.
+
+## Design Tokens
+
+```css
+:root {
+  --color-primary: #2D5A27;
+  --color-hero-bg: #FDE68A;
+  --color-surface: #FFEDD5;
+  --color-text: #27272A;
+  --color-accent: #EA580C;
+  --font-heading: 'Shippori Mincho', serif;
+  --font-body: 'Zen Maru Gothic', sans-serif;
+  --radius-card: 24px;
+  --radius-button: 9999px;
+  --spacing-base: 16px;
+  --shadow-organic: 0 4px 20px rgba(45, 90, 39, 0.08);
+}
+```
+
+</details>
+
+---
+
+<details>
+<summary>Screen Specifications</summary>
+
+### 首頁與特色 (Hero & Features)
+
+**Purpose:** 吸引目光，傳遞品牌定位，提供主要行動呼籲。
+
+**Layout:** 滿版暖黃色背景，置中排版，大字體標題向下延伸至三張垂直排列的特色卡片。
+
+**Key Elements:**
+- **Hero Title:** `'Shippori Mincho'`, 36px, `#27272A`, 內容 `陽光森活餐廳`
+- **Hero Subtitle:** `'Zen Maru Gothic'`, 16px, `#71717A`, 內容 `品味自然，享受純粹的森呼吸`
+- **CTA Button:** `#2D5A27` 背景, 滿版寬度, 56px 高, 圓角 `9999px`, 白色文字 `立即訂位`
+- **Feature Cards (x3):** 淡橘色 `#FFEDD5` 背景, 24px 圓角, 包含圖示與文字（嚴選在地食材、五星級主廚、綠意環繞環境）
+
+**States:**
+- **Empty:** N/A (Static content)
+- **Loading:** Skeleton loader for feature icons
+- **Error:** N/A
+
+**Components:**
+- **Feature Card:** `100% width`, `120px height`, `#FFEDD5`, 左側 48px 圖示, 右側文字
+
+**Interactions:**
+- **Click [CTA]:** Smooth scroll to footer section
+- **Hover [Card]:** Y-axis translate `-2px`, shadow intensifies
+
+**Responsive:**
+- **Mobile:** 垂直單欄堆疊, 左右 padding 24px
+
+### 精選菜單 (Menu Gallery)
+
+**Purpose:** 視覺化誘發食慾，展示餐廳核心產品。
+
+**Layout:** 水平滑動的圖片輪播 (Horizontal Scroll Snap)，搭配簡短菜名與描述。
+
+**Key Elements:**
+- **Section Title:** `24px`, 置左, 內容 `招牌森活料理`
+- **Gallery Container:** `flex-row`, `overflow-x-auto`, `snap-x`
+- **Menu Items:** `280px` 寬, `320px` 高, 頂部 `200px` 圖片, 底部淡橘色卡片顯示菜名與價格 (`#EA580C` 字體)
+
+**States:**
+- **Loading:** 圖片區塊顯示閃爍的灰色骨架屏
+- **Error:** 顯示預設插畫與「圖片無法載入」
+
+**Components:**
+- **Menu Card:** `280x320px`, `24px` radius, 包含圖片與 `16px` 標題
+
+**Interactions:**
+- **Swipe [Gallery]:** Snap to next card
+
+**Responsive:**
+- **Mobile:** 滿版寬度, 隱藏捲軸, 左右留白 `24px` (首尾卡片)
+
+### 套餐方案 (Pricing Tiers)
+
+**Purpose:** 清晰呈現價格與方案差異，促進升級消費。
+
+**Layout:** 垂直堆疊的三張定價卡片，中間方案視覺突顯。
+
+**Key Elements:**
+- **Tier 1 (晨光單人餐):** `NT$ 380`, 白色背景, 基礎邊框
+- **Tier 2 (森活雙人餐 - 推薦):** `NT$ 880`, `#2D5A27` 背景, 白色文字, 頂部帶有 `店長推薦` 標籤
+- **Tier 3 (陽光家庭宴):** `NT$ 1,680`, 白色背景, 基礎邊框
+- **Feature List:** 每張卡片內含 3-4 個打勾圖示的特點說明
+
+**States:**
+- **Empty:** N/A
+
+**Components:**
+- **Pricing Card:** `100% width`, padding `24px`, border-radius `24px`, shadow `var(--shadow-organic)`
+
+**Interactions:**
+- **Click [Select]:** 選中狀態出現粗綠色邊框
+
+**Responsive:**
+- **Mobile:** 垂直堆疊, 中間卡片稍微放大 (`scale-105`) 增加視覺焦點
+
+### 評價與位置 (Reviews & Location)
+
+**Purpose:** 建立信任感並提供實體到店的必要資訊。
+
+**Layout:** 頂部為文字評價輪播，中部為滿版地圖嵌入，底部為深色頁尾包含聯絡資訊。
+
+**Key Elements:**
+- **Review Bubble:** 氣泡框設計，淡橘色背景，包含五顆星星圖示與顧客留言
+- **Map Embed:** Google Maps iframe, `100% width`, `250px height`, `24px` 圓角
+- **Footer:** `#2D5A27` 森林綠背景, 白色文字, 包含地址、電話、營業時間
+- **Address Text:** `台北市大安區陽光路123號`
+
+**States:**
+- **Loading [Map]:** 顯示地圖佔位圖示與載入動畫
+
+**Components:**
+- **Footer Info Block:** 垂直排列, icon 搭配 14px 文字
+
+**Interactions:**
+- **Click [Phone Number]:** 觸發系統撥號確認
+- **Click [Address]:** 開啟 Google Maps 應用程式
+
+**Responsive:**
+- **Mobile:** 地圖高度 `250px`, 頁尾資訊單欄置中排列
+
+</details>
+
+---
+
+<details>
+<summary>Build Guide</summary>
+
+**Stack:** HTML + Tailwind CSS v3
+
+**Build Order:**
+1. **Design Tokens Setup** - Configure `tailwind.config.js` with specific colors (`#FDE68A`, `#2D5A27`), fonts, and border radii.
+2. **Screen 1: Hero & Features** - Establishes the main aesthetic, warm yellow top, light orange cards.
+3. **Screen 2: Menu Gallery** - Implements the horizontal scrolling behavior and image card UI.
+4. **Screen 3: Pricing** - Sets up the complex card layouts and the highlighted middle tier.
+5. **Screen 4: Reviews & Footer** - Integrates iframe map and finalizes the contrasting dark footer.
+
+</details>

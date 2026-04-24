@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>評價與位置 - 陽光森活餐廳</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,200..800&amp;family=Shippori+Mincho:wght@400;500;600;700;800&amp;family=Zen+Maru+Gothic:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2D5A27",
+                        "hero-bg": "#FDE68A",
+                        "surface": "#FFEDD5",
+                        "text": "#27272A",
+                        "muted": "#71717A",
+                        "accent": "#EA580C"
+                    },
+                    fontFamily: {
+                        "heading": ["Shippori Mincho", "serif"],
+                        "body": ["Zen Maru Gothic", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "2xl": "24px",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        "organic": "0 4px 20px rgba(45, 90, 39, 0.08)"
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            color: #27272A;
+            background-color: #FAFAFA; /* A subtle off-white to contrast the surface colors */
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Shippori Mincho', serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen bg-gray-50 flex flex-col items-center">
+<div class="w-full max-w-md bg-white min-h-screen flex flex-col shadow-lg overflow-x-hidden">
+<!-- Header -->
+<header class="flex items-center justify-between px-6 py-4 bg-white sticky top-0 z-10 border-b border-gray-100">
+<a href="index.html" aria-label="返回" class="text-text hover:text-primary transition-colors focus:outline-none flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 24px;">arrow_back</span>
+</a>
+<h1 class="font-heading font-bold text-xl text-text">顧客評價與位置</h1>
+<div class="w-6"></div> <!-- Spacer for centering -->
+</header>
+<main class="flex-1 flex flex-col pb-12">
+<!-- Reviews Section -->
+<section class="pt-8 pb-6 px-6 bg-white">
+<div class="flex items-center justify-between mb-6">
+<h2 class="font-heading font-bold text-2xl text-text">顧客真實評價</h2>
+<div class="flex items-center gap-1 text-accent">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 20px;">star</span>
+<span class="font-bold font-body">4.9</span>
+<span class="text-sm text-muted ml-1">(128)</span>
+</div>
+</div>
+<!-- Review Carousel (Simulated with horizontal scroll) -->
+<div class="flex overflow-x-auto gap-4 pb-4 snap-x snap-mandatory -mx-6 px-6 hide-scrollbar" style="scrollbar-width: none;">
+<!-- Review Bubble 1 -->
+<div class="snap-center shrink-0 w-72 bg-surface rounded-2xl p-5 shadow-organic flex flex-col gap-3 relative">
+<div class="absolute -bottom-2 left-8 w-4 h-4 bg-surface transform rotate-45"></div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-cover bg-center" data-alt="close up portrait of a smiling young asian woman with short hair in natural lighting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBpVETicw1OnNayyw_mYxv2npDMUoAWAJIvmLHJckgADaTu6yJTZocZH381JCn5muPUoSe3KmI6MvxF39dPYMMXZKrgVFt-O3RnmCgzcv5shsu6wfWXI9zq6FZRCqEB_l4YIW1slKJEGUMj1Z47uRRAaMpGMbk-W7uFGB9Lv9BPFw9ZBOYlS2jG06qNDDO5cI2sgtEtmZNaRQZrsZ9p0V1mJ60ag0VhNl2LNoYNplYT1ASy_wcXWSjtE136tYHOBfxNRKaBtHxob5Za');"></div>
+<div>
+<p class="font-bold text-text text-sm">林依晨</p>
+<p class="text-xs text-muted">在地嚮導</p>
+</div>
+</div>
+<div class="flex text-accent gap-0.5">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 16px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 16px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 16px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 16px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 16px;">star</span>
+</div>
+<p class="text-sm text-text leading-relaxed">
+                            「環境真的超級放鬆，彷彿置身於森林之中。餐點非常注重原味，雙人套餐份量很足，強烈推薦他們的招牌沙拉！」
+                        </p>
+<p class="text-xs text-muted mt-auto pt-2">2 週前</p>
+</div>
+<!-- Review Bubble 2 -->
+<div class="snap-center shrink-0 w-72 bg-surface rounded-2xl p-5 shadow-organic flex flex-col gap-3 relative">
+<div class="absolute -bottom-2 left-8 w-4 h-4 bg-surface transform rotate-45"></div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-cover bg-center" data-alt="portrait of a handsome young man wearing glasses with a casual smile outdoors" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCkbAnWxMhmQBVrUxBk59DqKxtfW58tsyjCQX9muSRckvM0cJy4r2U7PNSV-TpJt92j7i_2fZ4A09F0kO9UmwF9rs81v8xfcDyOIL0ZxjqqqGF4r1cXM2hmKW-VpTnCL3OIkgcsk6h5Ye3kxJE4GWgmzKjL-ymHR9ocuPnxdZCz7dkoj_Y6KnBHHzoMzW_1giqW6p9roLDyJmkIdGYGbqwYD2OeD0tPvrRAlVEnmHVsCgf9NdvXEYx1wDx-TDPRu30N0XP-X1JS-suk');"></div>
+<div>
+<p class="font-bold text-text text-sm">陳柏霖</p>
+<p class="text-xs text-muted">美食部落客</p>
+</div>
+</div>
+<div class="flex text-accent gap-0.5">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 16px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 16px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 16px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 16px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 16px;">star</span>
+</div>
+<p class="text-sm text-text leading-relaxed">
+                            「服務態度親切，食材新鮮吃得出來。特別喜歡陽光灑進來的窗邊座位，是一個非常適合週末早午餐的好地方。」
+                        </p>
+<p class="text-xs text-muted mt-auto pt-2">1 個月前</p>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<div class="h-2 bg-gray-50 w-full"></div>
+<!-- Location Section -->
+<section class="pt-8 px-6 bg-white flex-1">
+<h2 class="font-heading font-bold text-2xl text-text mb-6">在哪裡找到我們</h2>
+<!-- Map Container -->
+<div class="w-full h-[250px] rounded-2xl overflow-hidden shadow-organic relative bg-gray-100 group">
+<!-- Skeleton Loader -->
+<div class="absolute inset-0 flex items-center justify-center animate-pulse bg-gray-200">
+<span class="material-symbols-outlined text-gray-400" style="font-size: 48px;">map</span>
+</div>
+<!-- Map Image Placeholder (Since iframe can't be reliably generated, using image) -->
+<div class="absolute inset-0 bg-cover bg-center z-10 opacity-90 transition-opacity" data-alt="a digital map view with streets and a prominent red location pin indicating a destination" data-location="Taipei" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCFq-HvlRQW4gi2miWZ1aw_FDAKY9ycp49X1yAZnZEU0CmAdPUatKZBRcrVbWj_MBelxfNyDwptCpkYixMbJaytVTOHB2YNEMG6XhWmXdgE8177XddUuy8LFeC3v3rRSNdKL28yYpdyrP0XNXby9WfphDzhnXsz29wTV8pF6Pwp8SrSmeXMSk-UAMEH_4fmQvkpnTtxEaYs4drPht3Fd8sE4z0Iz8y6fOKrDBeWSRTVtVyz8vKyWsa2Sm4sBDAFCY1qiR45XZSTrD0e');">
+</div>
+<!-- Gradient overlay to make text readable if overlaid, and to look nice -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent z-10 pointer-events-none"></div>
+<div class="absolute bottom-4 right-4 z-20">
+<a class="bg-white rounded-full p-2 shadow-md flex items-center justify-center text-primary hover:bg-gray-50 transition-colors" href="https://maps.google.com/?q=台北市大安區陽光路123號" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">directions</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Contact Info -->
+<footer class="bg-primary text-white rounded-t-3xl pt-8 pb-10 px-8 mt-auto shadow-[0_-10px_30px_rgba(45,90,39,0.15)] relative z-20">
+<h3 class="font-heading font-bold text-xl mb-6 text-hero-bg">聯絡資訊</h3>
+<ul class="flex flex-col gap-6">
+<!-- Address -->
+<li>
+<a class="flex items-start gap-4 hover:opacity-80 transition-opacity group" href="https://maps.google.com/?q=台北市大安區陽光路123號" rel="noopener noreferrer" target="_blank">
+<div class="bg-white/10 p-2 rounded-lg group-hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-hero-bg" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="flex flex-col mt-1">
+<span class="text-sm text-white/70 mb-1">地址</span>
+<span class="font-medium">台北市大安區陽光路123號</span>
+<span class="text-xs text-hero-bg mt-1 underline underline-offset-2">在 Google Maps 開啟</span>
+</div>
+</a>
+</li>
+<!-- Phone -->
+<li>
+<a class="flex items-start gap-4 hover:opacity-80 transition-opacity group" href="tel:02-2345-6789">
+<div class="bg-white/10 p-2 rounded-lg group-hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-hero-bg" style="font-variation-settings: 'FILL' 1;">call</span>
+</div>
+<div class="flex flex-col mt-1">
+<span class="text-sm text-white/70 mb-1">預約專線</span>
+<span class="font-medium font-body tracking-wider">02-2345-6789</span>
+</div>
+</a>
+</li>
+<!-- Hours -->
+<li>
+<div class="flex items-start gap-4">
+<div class="bg-white/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-hero-bg" style="font-variation-settings: 'FILL' 1;">schedule</span>
+</div>
+<div class="flex flex-col mt-1 w-full">
+<span class="text-sm text-white/70 mb-1">營業時間</span>
+<div class="flex justify-between items-center text-sm mb-1">
+<span>平日 (一至五)</span>
+<span>11:00 - 21:30</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span>假日 (六、日)</span>
+<span>10:30 - 22:00</span>
+</div>
+<span class="text-xs text-white/50 mt-2">* 每月第二週的週二公休</span>
+</div>
+</div>
+</li>
+</ul>
+<div class="mt-8 pt-6 border-t border-white/20 text-center flex flex-col gap-2">
+<p class="text-xs text-white/60">© 2024 陽光森活餐廳 All Rights Reserved.</p>
+</div>
+</footer>
+</div>
+</body></html>
